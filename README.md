@@ -30,6 +30,7 @@ Built for **Level 2 – Yellow Belt** of the Stellar frontend challenge.
 | **Contract ID** | [`CBTGMFGOSCQL7B657ELHVTWH5ACDEU7CGRQP4STWHTCNWEZSWBM4UVKF`](https://stellar.expert/explorer/testnet/contract/CBTGMFGOSCQL7B657ELHVTWH5ACDEU7CGRQP4STWHTCNWEZSWBM4UVKF) |
 | **Funding goal** | 50 XLM (500,000,000 stroops) |
 | **Pledge asset** | Native XLM (testnet SAC `CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC`) |
+| **Example `pledge` call (2 XLM, signed in-browser by a connected wallet)** | [`66ea8d90f3d548af5ae004464fa89222f76ec3f7a0052f464907a58d19451a5a`](https://stellar.expert/explorer/testnet/tx/66ea8d90f3d548af5ae004464fa89222f76ec3f7a0052f464907a58d19451a5a) |
 | **Example `pledge` call (2 XLM, from the CLI)** | [`d134600d981b9e79f90e53fff53148e10cbec12c808cecc27b8831d56073bd07`](https://stellar.expert/explorer/testnet/tx/d134600d981b9e79f90e53fff53148e10cbec12c808cecc27b8831d56073bd07) |
 
 ## Contract
@@ -121,3 +122,7 @@ app/page.tsx                 # Main page — wires wallet, campaign state, pledg
 **Live campaign progress (read from the deployed contract)**
 
 ![Campaign progress](docs/screenshot-campaign.png)
+
+**Successful pledge, signed by a connected wallet in the browser**
+
+![Successful pledge](docs/screenshot-pledge-success.png)
